@@ -1,0 +1,10 @@
+[project]
+name = "crm-api"
+version = "0.1.0"
+description = "CRM API emulator that forwards leads to Telegram"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.uv]
+package = false
